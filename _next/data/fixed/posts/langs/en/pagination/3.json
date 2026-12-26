@@ -3,6 +3,12 @@
     "lang": "en",
     "previews": [
       {
+        "slug": "Client-Centric-Consistency-Models",
+        "title": "Client-Centric Consistency Models",
+        "date": "2021-07-03 15:06:02",
+        "content": "Eventual consistent data stores work fine as long as clients always access the same replica. However, problems arise when different replicas are..."
+      },
+      {
         "slug": "cap",
         "title": "CAP Theorem",
         "date": "2021-06-07 13:57:06",
@@ -55,12 +61,6 @@
         "title": "Testable Design",
         "date": "2021-01-24 20:30:40",
         "content": "Guidelines for Testable Design Testability issues  A programmer struggling to write a test is facing off against one of a few common show-stoppers...."
-      },
-      {
-        "slug": "SOLID",
-        "title": "SOLID Design Principles",
-        "date": "2021-01-10 17:14:33",
-        "content": "In object-oriented computer programming, SOLID is acronym and stands for a set of five design principles documented by Robert C. Martin. Keep your..."
       }
     ],
     "prevPageUrl": "/posts/langs/en/pagination/2",

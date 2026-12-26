@@ -3,6 +3,12 @@
     "lang": "en",
     "previews": [
       {
+        "slug": "vector-database",
+        "title": "Vector Database",
+        "date": "2024-09-29 19:19:40",
+        "content": "A vector database indexes and stores vector embeddings for fast retrieval and similarity search, with capabilities like CRUD operations. Vector..."
+      },
+      {
         "slug": "dll-hijacking-via-zlib-dll-proxy",
         "title": "DLL Hijacking via zlib DLL Proxy",
         "date": "2024-07-21 11:59:24",
@@ -55,12 +61,6 @@
         "title": "Java Concurrent Programming",
         "date": "2021-10-06 23:09:55",
         "content": "Introduction  At the beginning, a program ran from start to finish, it had access to all resources on the system. Nowadays with operating systems we..."
-      },
-      {
-        "slug": "Client-Centric-Consistency-Models",
-        "title": "Client-Centric Consistency Models",
-        "date": "2021-07-03 15:06:02",
-        "content": "Eventual consistent data stores work fine as long as clients always access the same replica. However, problems arise when different replicas are..."
       }
     ],
     "prevPageUrl": "/posts/langs/en/pagination/1",

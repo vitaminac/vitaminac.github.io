@@ -4,6 +4,12 @@
     "tag": "Workspace Setup",
     "previews": [
       {
+        "slug": "ai-setup",
+        "title": "24H7D AI Assistant Setup",
+        "date": "2026-12-26 17:43:37",
+        "content": "Agent Harness & Runtime Installation  First we need an agent harness + runtime. I recommend to use Pi coding agent which is easy, fast to use and you..."
+      },
+      {
         "slug": "openwrt",
         "title": "OpenWrt Configuration",
         "date": "2025-12-21 21:20:07",

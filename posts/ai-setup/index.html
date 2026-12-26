@@ -1,0 +1,656 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="content-language" content="en" />
+    <link rel="icon" href="/favicon.ico" />
+    <title>24H7D AI Assistant Setup</title>
+    <meta name="og:title" content="24H7D AI Assistant Setup" />
+    <meta name="author" content="Gao" />
+    <meta
+      name="keywords"
+      content="Workspace Setup,Mac Mini,DeepSeek,Pi Coding Agent"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="next-head-count" content="10" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css"
+      integrity="sha512-KfkfwYDsLkIlwQp6LFnl8zNdLGxu9YAA1QvwINks4PhcElQSvqcyVLLD9aMhXd13uQjoXtEKNosOWaZqXgel0g=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+      integrity="sha512-c42qTSw/wPZ3/5LBzD+Bw5f7bSF2oxou6wEb+I/lqeaKV5FDIfMvvRp772y4jcJLKuGUOpbJMdg/BTl50fJYAw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/katex@0.16.27/dist/katex.min.css"
+      integrity="sha384-Pu5+C18nP5dwykLJOhd2U4Xen7rjScHN/qusop27hdd2drI+lL5KvX7YntvT8yew"
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.7.0/styles/default.min.css"
+      integrity="sha512-hasIneQUHlh06VNBe7f6ZcHmeRTLIaQWFd43YriJ0UND19bvYRauxthDg8E4eVNPm9bRUhr5JGeqH7FRFXQu5g=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link
+      rel="preload"
+      href="/_next/static/css/a169840b427f8744.css"
+      as="style"
+    />
+    <link
+      rel="stylesheet"
+      href="/_next/static/css/a169840b427f8744.css"
+      data-n-g=""
+    />
+    <link
+      rel="preload"
+      href="/_next/static/css/b6f191fba809344d.css"
+      as="style"
+    />
+    <link
+      rel="stylesheet"
+      href="/_next/static/css/b6f191fba809344d.css"
+      data-n-p=""
+    />
+    <noscript data-n-css=""></noscript>
+    <script
+      defer=""
+      nomodule=""
+      src="/_next/static/chunks/polyfills-42372ed130431b0a.js"
+    ></script>
+    <script src="/_next/static/chunks/webpack.js" defer=""></script>
+    <script src="/_next/static/chunks/framework.js" defer=""></script>
+    <script src="/_next/static/chunks/main.js" defer=""></script>
+    <script src="/_next/static/chunks/pages/_app.js" defer=""></script>
+    <script src="/_next/static/chunks/367.js" defer=""></script>
+    <script src="/_next/static/chunks/573.js" defer=""></script>
+    <script src="/_next/static/chunks/287.js" defer=""></script>
+    <script
+      src="/_next/static/chunks/pages/posts/%5Bslug%5D.js"
+      defer=""
+    ></script>
+    <script src="/_next/static/fixed/_buildManifest.js" defer=""></script>
+    <script src="/_next/static/fixed/_ssgManifest.js" defer=""></script>
+  </head>
+  <body>
+    <div id="__next">
+      <link
+        rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/css/bootstrap.min.css"
+        integrity="sha384-4Q6Gf2aSP4eDXB8Miphtr37CMZZQ5oXLH2yaXMJ2w8e2ZtHTl7GptT4jmndRuHDT"
+        crossorigin="anonymous"
+      />
+      <nav
+        class="navbar navbar-expand-md navbar-light sticky-top NavigationBar_navBar__fSiIq tw-bg-white/95 tw-shadow tw-shadow-black/25"
+      >
+        <div class="container-fluid px-md-5">
+          <div class="navbar-brand animate__animated animate__pulse">
+            <span
+              class="tw-rounded tw-bg-black tw-p-1 tw-text-xl tw-font-medium tw-text-white"
+              >Gao&#x27;s blog</span
+            >
+          </div>
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarSupportedContent"
+            aria-controls="navbarSupportedContent"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="navbar-collapse collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav mb-2 mb-lg-0 ms-auto">
+              <li class="nav-item">
+                <a
+                  class="nav-link active"
+                  aria-current="page"
+                  href="/posts/langs/en/pagination/1/"
+                  >Home</a
+                >
+              </li>
+              <li class="nav-item">
+                <a
+                  class="nav-link"
+                  aria-current="page"
+                  href="/posts/langs/en/tags/"
+                  >Tags</a
+                >
+              </li>
+              <li class="nav-item dropdown">
+                <a
+                  class="nav-link dropdown-toggle"
+                  href="#"
+                  role="button"
+                  data-bs-toggle="dropdown"
+                  aria-expanded="false"
+                  >Language</a
+                >
+                <ul class="dropdown-menu dropdown-menu-end">
+                  <li>
+                    <a class="dropdown-item" href="/posts/langs/en/">English</a>
+                  </li>
+                  <li>
+                    <a class="dropdown-item" href="/posts/langs/es/">Spanish</a>
+                  </li>
+                  <li>
+                    <a class="dropdown-item" href="/posts/langs/zh/">Chinese</a>
+                  </li>
+                </ul>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+      <main>
+        <header
+          class="tw-relative tw-flex tw-h-96 tw-w-full tw-flex-col tw-content-center tw-justify-center tw-bg-cover tw-bg-center tw-bg-no-repeat tw-text-center tw-text-white"
+          style="
+            background-image: url(/_next/static/media/default-post-preview.c96b099a.jpeg);
+            left: calc(50% - 50vw);
+          "
+        >
+          <h1>24H7D AI Assistant Setup</h1>
+          <p>Author: Gao</p>
+          <span
+            ><i class="fa-regular fa-calendar"></i
+            ><time class="tw-pl-1.5" datetime="2026-12-26 17:43:37"
+              >December 26, 2026</time
+            ></span
+          >
+          <section class="tw-mt-3 tw-text-center">
+            <p>Tags<!-- -->:</p>
+            <ul class="tw-p-0">
+              <li class="tw-inline tw-px-1">
+                <a
+                  class="tw-m-0.5 tw-inline-block tw-rounded tw-border tw-border-solid tw-border-white tw-bg-neutral-300 tw-px-2 tw-text-sm tw-leading-6 tw-text-white tw-no-underline hover:tw-bg-sky-300"
+                  href="/posts/langs/en/tags/Workspace%20Setup/"
+                  >Workspace Setup</a
+                >
+              </li>
+            </ul>
+          </section>
+          <section class="tw-mt-3 tw-text-center">
+            <p>Keywords<!-- -->:</p>
+            <ul class="tw-p-0">
+              <li class="tw-inline tw-px-1">
+                <a
+                  class="tw-m-0.5 tw-inline-block tw-rounded tw-border tw-border-solid tw-border-white tw-bg-neutral-300 tw-px-2 tw-text-sm tw-leading-6 tw-text-white tw-no-underline hover:tw-bg-sky-300"
+                  href="/posts/langs/en/tags/Mac%20Mini/"
+                  >Mac Mini</a
+                >
+              </li>
+              <li class="tw-inline tw-px-1">
+                <a
+                  class="tw-m-0.5 tw-inline-block tw-rounded tw-border tw-border-solid tw-border-white tw-bg-neutral-300 tw-px-2 tw-text-sm tw-leading-6 tw-text-white tw-no-underline hover:tw-bg-sky-300"
+                  href="/posts/langs/en/tags/DeepSeek/"
+                  >DeepSeek</a
+                >
+              </li>
+              <li class="tw-inline tw-px-1">
+                <a
+                  class="tw-m-0.5 tw-inline-block tw-rounded tw-border tw-border-solid tw-border-white tw-bg-neutral-300 tw-px-2 tw-text-sm tw-leading-6 tw-text-white tw-no-underline hover:tw-bg-sky-300"
+                  href="/posts/langs/en/tags/Pi%20Coding%20Agent/"
+                  >Pi Coding Agent</a
+                >
+              </li>
+            </ul>
+          </section>
+        </header>
+        <div class="container">
+          <div class="row">
+            <nav class="Post_toc__TAzIW col-12 col-lg-3 order-lg-2">
+              <ol>
+                <li>
+                  <a href="#Agent-Harness--Runtime-Installation"
+                    >Agent Harness &#x26; Runtime Installation</a
+                  >
+                </li>
+                <li>
+                  <a href="#Third-Party-API-Gateway-Configuration"
+                    >Third Party API Gateway Configuration</a
+                  >
+                </li>
+                <li>
+                  <a href="#Local-Model-Configuration"
+                    >Local Model Configuration</a
+                  >
+                </li>
+                <li><a href="#Obsidian">Obsidian</a></li>
+              </ol>
+            </nav>
+            <article class="Post_content__QBxez col-12 order-lg-1 col-lg-9">
+              <h1 id="Agent-Harness--Runtime-Installation">
+                Agent Harness &amp; Runtime Installation<a
+                  aria-hidden="true"
+                  tabindex="-1"
+                  href="#Agent-Harness--Runtime-Installation"
+                  ><i class="fa-solid fa-link"></i
+                ></a>
+              </h1>
+              <p>
+                First we need an agent harness + runtime. I recommend to use Pi
+                coding agent which is easy, fast to use and you can have more
+                control with their agent hardness and extended capabilities. We
+                can use Pi agent with 3rd party API gateway and locally deployed
+                model. Run following command to install
+              </p>
+              <pre><code class="hljs language-bash">brew install fd ripgrep
+brew install pi-coding-agent
+</code></pre>
+              <h1 id="Third-Party-API-Gateway-Configuration">
+                Third Party API Gateway Configuration<a
+                  aria-hidden="true"
+                  tabindex="-1"
+                  href="#Third-Party-API-Gateway-Configuration"
+                  ><i class="fa-solid fa-link"></i
+                ></a>
+              </h1>
+              <p>
+                To keep API key secret, we should use MacOS Keychain. Let store
+                the API key in the Keychain first
+              </p>
+              <pre><code class="hljs language-bash">security add-generic-password -a <span class="hljs-string">&quot;<span class="hljs-variable">$USER</span>&quot;</span> -s opencode -w <span class="hljs-string">&#x27;oc_sk_...&#x27;</span>
+</code></pre>
+              <p>
+                To use third party provided API Gateway e.g. OpenCode Go
+                subscription, we can configure via modifying file
+                <code>~/.pi/agent/settings.json</code> with following content:
+              </p>
+              <pre><code>{
+    &quot;defaultProvider&quot;: &quot;opencode-go&quot;,
+    &quot;defaultModel&quot;: &quot;deepseek-v4.1-flash&quot;,
+    &quot;defaultThinkingLevel&quot;: &quot;max&quot;
+}
+</code></pre>
+              <p>
+                In order to enable access we need to configure the API key via
+                adding following file to <code>~/.zshenv</code>
+              </p>
+              <pre><code class="hljs language-bash"><span class="hljs-built_in">export</span> OPENCODE_API_KEY=<span class="hljs-string">&quot;<span class="hljs-subst">$(security find-generic-password -a <span class="hljs-string">&quot;<span class="hljs-variable">$USER</span>&quot;</span> -s opencode -w)</span>&quot;</span>
+</code></pre>
+              <p>
+                Some other option to consider is for example Google AI Studio
+                with its generous free tier plan via
+                <a
+                  href="https://aistudio.google.com/api-keys"
+                  rel="nofollow"
+                  target="_blank"
+                  >API key</a
+                >. As of December 2026, following free-tier model are available
+                with some rate limit but is comparable to DeepSeek V4.1 Flash:
+              </p>
+              <table>
+                <thead>
+                  <tr>
+                    <th>Model</th>
+                    <th>Context window</th>
+                    <th>Free tier limit</th>
+                    <th>Thinking effort</th>
+                    <th>AA Intelligence Index</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>DeepSeek V4.1 Flash</td>
+                    <td>1M</td>
+                    <td>N/A</td>
+                    <td>max</td>
+                    <td>40</td>
+                  </tr>
+                  <tr>
+                    <td>Gemini Helium</td>
+                    <td>1M</td>
+                    <td>5 RPM, 250K TPM, 20 RPD</td>
+                    <td><code>xhigh</code></td>
+                    <td>55</td>
+                  </tr>
+                  <tr>
+                    <td>Gemini 4 Hydrogen</td>
+                    <td>1M</td>
+                    <td>5 RPM, 250K TPM, 20 RPD</td>
+                    <td><code>xhigh</code></td>
+                    <td>51</td>
+                  </tr>
+                </tbody>
+              </table>
+              <p>
+                To use a Google AI Studio key with Pi, store it in the Keychain
+                under a <code>gemini</code> service and export
+                <code>GEMINI_API_KEY</code> in <code>~/.zshenv</code> (Pi&#x27;s
+                provider name for Google AI Studio is <code>google</code>):
+              </p>
+              <pre><code class="hljs language-bash">security add-generic-password -a <span class="hljs-string">&quot;<span class="hljs-variable">$USER</span>&quot;</span> -s gemini -w <span class="hljs-string">&#x27;AIza...&#x27;</span>
+</code></pre>
+              <pre><code class="hljs language-bash"><span class="hljs-built_in">export</span> GEMINI_API_KEY=<span class="hljs-string">&quot;<span class="hljs-subst">$(security find-generic-password -a <span class="hljs-string">&quot;<span class="hljs-variable">$USER</span>&quot;</span> -s gemini -w)</span>&quot;</span>
+</code></pre>
+              <p>
+                To make it the default, update
+                <code>~/.pi/agent/settings.json</code>:
+              </p>
+              <pre><code>{
+    &quot;defaultProvider&quot;: &quot;google&quot;,
+    &quot;defaultModel&quot;: &quot;gemini-helium&quot;,
+    &quot;defaultThinkingLevel&quot;: &quot;xhigh&quot;
+}
+</code></pre>
+              <h1 id="Local-Model-Configuration">
+                Local Model Configuration<a
+                  aria-hidden="true"
+                  tabindex="-1"
+                  href="#Local-Model-Configuration"
+                  ><i class="fa-solid fa-link"></i
+                ></a>
+              </h1>
+              <p>
+                We can run a local LLM using Ollama. Run following command to
+                install
+              </p>
+              <pre><code class="hljs language-bash">brew install ollama
+</code></pre>
+              <p>
+                To save the model to external storage, we can set environment
+                variable <code>OLLAMA_MODELS</code>:
+              </p>
+              <pre><code class="hljs language-bash">/usr/libexec/PlistBuddy -c <span class="hljs-string">&quot;Add :EnvironmentVariables:OLLAMA_MODELS string /&lt;path to your external disk&gt;/Ollama&quot;</span> ~/Library/LaunchAgents/homebrew.mxcl.ollama.plist
+launchctl unload ~/Library/LaunchAgents/homebrew.mxcl.ollama.plist
+launchctl load ~/Library/LaunchAgents/homebrew.mxcl.ollama.plist
+</code></pre>
+              <p>Start ollama in the background and restart at login</p>
+              <pre><code class="hljs language-bash">brew services start ollama
+</code></pre>
+              <p>
+                Now we need to choose a LLM model for running locally. I
+                recommend to use
+                <a
+                  href="https://huggingface.co/Qwen/Qwen3.5-9B"
+                  rel="nofollow"
+                  target="_blank"
+                  ><code>Qwen/Qwen3.5-9B</code></a
+                >
+                for Mac Mini with 16GB RAM or
+                <a
+                  href="https://huggingface.co/unsloth/Qwen3.5-35B-A3B-GGUF"
+                  rel="nofollow"
+                  target="_blank"
+                  ><code>unsloth/Qwen3.5-35B-A3B-GGUF</code></a
+                >
+                for 24G RAM. This model is supported by ollama (see
+                <a
+                  href="https://ollama.com/library/qwen3.5"
+                  rel="nofollow"
+                  target="_blank"
+                  >model page</a
+                >). Use following command to download the model:
+              </p>
+              <pre><code class="hljs language-bash">ollama pull qwen3.5:9b
+</code></pre>
+              <p>Run it locally and verify the functionality.</p>
+              <pre><code class="hljs language-bash">ollama run qwen3.5 --think=<span class="hljs-literal">false</span>
+</code></pre>
+              <p>
+                The default parameter of qwen3.5 by ollama has problem we need
+                to fix it
+              </p>
+              <p>
+                Save following content as
+                <code>./qwen3.5-fix-tool-usage.Modelfile</code>
+              </p>
+              <pre><code>FROM qwen3.5:9b
+# JSON format has many repetitive character, setting to 0
+PARAMETER presence_penalty 0
+PARAMETER frequency_penalty 0
+# we need deterministic answer for agentic usage
+PARAMETER temperature 0.5
+# sets the context window size to 4096
+PARAMETER num_ctx 65536
+</code></pre>
+              <pre><code class="hljs language-bash">ollama create qwen3.5-fix-tool-usage -f ./qwen3.5-fix-tool-usage.Modelfile
+</code></pre>
+              <p>
+                To use the local model with Pi, register Ollama as an
+                OpenAI-compatible provider in
+                <code>~/.pi/agent/models.json</code>:
+              </p>
+              <pre><code class="hljs language-json"><span class="hljs-punctuation">{</span>
+    <span class="hljs-attr">&quot;$schema&quot;</span><span class="hljs-punctuation">:</span> <span class="hljs-string">&quot;https://pi.dev/schemas/models.schema.json&quot;</span><span class="hljs-punctuation">,</span>
+    <span class="hljs-attr">&quot;providers&quot;</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+        <span class="hljs-attr">&quot;ollama&quot;</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+            <span class="hljs-attr">&quot;baseUrl&quot;</span><span class="hljs-punctuation">:</span> <span class="hljs-string">&quot;http://localhost:11434/v1&quot;</span><span class="hljs-punctuation">,</span>
+            <span class="hljs-attr">&quot;api&quot;</span><span class="hljs-punctuation">:</span> <span class="hljs-string">&quot;openai-completions&quot;</span><span class="hljs-punctuation">,</span>
+            <span class="hljs-attr">&quot;apiKey&quot;</span><span class="hljs-punctuation">:</span> <span class="hljs-string">&quot;ollama&quot;</span><span class="hljs-punctuation">,</span>
+            <span class="hljs-attr">&quot;models&quot;</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">[</span>
+                <span class="hljs-punctuation">{</span> <span class="hljs-attr">&quot;id&quot;</span><span class="hljs-punctuation">:</span> <span class="hljs-string">&quot;qwen3.5-fix-tool-usage&quot;</span><span class="hljs-punctuation">,</span> <span class="hljs-attr">&quot;contextWindow&quot;</span><span class="hljs-punctuation">:</span> <span class="hljs-number">65536</span> <span class="hljs-punctuation">}</span>
+            <span class="hljs-punctuation">]</span>
+        <span class="hljs-punctuation">}</span>
+    <span class="hljs-punctuation">}</span>
+<span class="hljs-punctuation">}</span>
+</code></pre>
+              <p>
+                Pi picks up the new provider when opening <code>/model</code>,
+                then the model can be selected there. To make it the default,
+                update <code>~/.pi/agent/settings.json</code>:
+              </p>
+              <pre><code class="hljs language-json"><span class="hljs-punctuation">{</span>
+    <span class="hljs-attr">&quot;defaultProvider&quot;</span><span class="hljs-punctuation">:</span> <span class="hljs-string">&quot;ollama&quot;</span><span class="hljs-punctuation">,</span>
+    <span class="hljs-attr">&quot;defaultModel&quot;</span><span class="hljs-punctuation">:</span> <span class="hljs-string">&quot;qwen3.5-fix-tool-usage&quot;</span><span class="hljs-punctuation">,</span>
+    <span class="hljs-attr">&quot;defaultThinkingLevel&quot;</span><span class="hljs-punctuation">:</span> <span class="hljs-string">&quot;off&quot;</span>
+<span class="hljs-punctuation">}</span>
+</code></pre>
+              <h1 id="Obsidian">
+                Obsidian<a aria-hidden="true" tabindex="-1" href="#Obsidian"
+                  ><i class="fa-solid fa-link"></i
+                ></a>
+              </h1>
+              <pre><code class="hljs language-bash">brew install --cask obsidian
+</code></pre>
+              <p>
+                I have asked agent to store all the agents rules &amp; shared
+                memory into <code>Obsidian</code>.
+              </p>
+            </article>
+          </div>
+          <aside></aside>
+        </div>
+      </main>
+      <footer class="tw-text-center tw-text-gray-400">
+        <ul class="list-inline text-center tw-text-stone-700">
+          <li class="list-inline-item">
+            <a
+              class="tw-text-stone-700"
+              target="_blank"
+              href="https://www.linkedin.com/in/shuxig"
+              ><span class="fa-stack fa-lg"
+                ><i class="fa fa-circle fa-stack-2x"></i
+                ><i class="fab fa-linkedin-in fa-stack-1x fa-inverse"></i></span
+            ></a>
+          </li>
+          <li class="list-inline-item">
+            <a
+              class="tw-text-stone-700"
+              target="_blank"
+              href="https://github.com/vitaminac"
+              ><span class="fa-stack fa-lg"
+                ><i class="fa fa-circle fa-stack-2x"></i
+                ><i class="fab fa-github fa-stack-1x fa-inverse"></i></span
+            ></a>
+          </li>
+          <li class="list-inline-item">
+            <a
+              class="tw-text-stone-700"
+              target="_blank"
+              href="https://gist.github.com/vitaminac"
+              ><span class="fa-stack fa-lg"
+                ><i class="fa fa-circle fa-stack-2x"></i
+                ><i
+                  class="fab fa-github-square fa-stack-1x fa-inverse"
+                ></i></span
+            ></a>
+          </li>
+          <li class="list-inline-item">
+            <a
+              class="tw-text-stone-700"
+              target="_blank"
+              href="https://gitlab.com/vitaminac"
+              ><span class="fa-stack fa-lg"
+                ><i class="fa fa-circle fa-stack-2x"></i
+                ><i class="fab fa-gitlab fa-stack-1x fa-inverse"></i></span
+            ></a>
+          </li>
+          <li class="list-inline-item">
+            <a
+              class="tw-text-stone-700"
+              target="_blank"
+              href="https://www.xiaohongshu.com/user/profile/622dca68000000001000c9b2"
+              ><span class="fa-stack fa-lg"
+                ><img
+                  alt="小红书"
+                  loading="lazy"
+                  width="256"
+                  height="256"
+                  decoding="async"
+                  data-nimg="1"
+                  class="tw-max-h-full tw-max-w-full"
+                  style="color: transparent"
+                  src="/_next/static/media/redbook.d1759325.svg" /></span
+            ></a>
+          </li>
+          <li class="list-inline-item">
+            <a
+              class="tw-text-stone-700"
+              target="_blank"
+              href="https://www.kaggle.com/dalao1002"
+              ><span class="fa-stack fa-lg"
+                ><i class="fa fa-circle fa-stack-2x"></i
+                ><i class="fab fa-kaggle fa-stack-1x fa-inverse"></i></span
+            ></a>
+          </li>
+          <li class="list-inline-item">
+            <a
+              class="tw-text-stone-700"
+              target="_blank"
+              href="https://leetcode.com/dalao1002"
+              ><span class="fa-stack fa-lg"
+                ><i class="fa fa-circle fa-stack-2x"></i
+                ><i class="fas fa-code fa-stack-1x fa-inverse"></i></span
+            ></a>
+          </li>
+          <li class="list-inline-item">
+            <a
+              class="tw-text-stone-700"
+              target="_blank"
+              href="mailto:dalao1002@gmail.com?subject=From my blog&amp;body=Hi,I found this website very useful"
+              ><span class="fa-stack fa-lg"
+                ><i class="fa fa-circle fa-stack-2x"></i
+                ><i class="fas fa-envelope fa-stack-1x fa-inverse"></i></span
+            ></a>
+          </li>
+        </ul>
+        <img
+          alt="QR"
+          loading="lazy"
+          width="1710"
+          height="624"
+          decoding="async"
+          data-nimg="1"
+          class="tw-mx-auto tw-max-w-full tw-object-contain tw-object-center lg:tw-max-w-xl"
+          style="color: transparent"
+          src="/_next/static/media/QR.b48259ea.png"
+        />
+        <p>Copyright © Gao&#x27;s blog 2026</p>
+      </footer>
+    </div>
+    <script id="__NEXT_DATA__" type="application/json">
+      {
+        "props": {
+          "pageProps": {
+            "postData": {
+              "slug": "ai-setup",
+              "tags": ["Workspace Setup"],
+              "keywords": ["Mac Mini", "DeepSeek", "Pi Coding Agent"],
+              "isDraft": false,
+              "isArchived": false,
+              "title": "24H7D AI Assistant Setup",
+              "date": "2026-12-26 17:43:37",
+              "isLegacy": false,
+              "lang": "en",
+              "tocHtml": "\u003col\u003e\n\u003cli\u003e\u003ca href=\"#Agent-Harness--Runtime-Installation\"\u003eAgent Harness \u0026#x26; Runtime Installation\u003c/a\u003e\u003c/li\u003e\n\u003cli\u003e\u003ca href=\"#Third-Party-API-Gateway-Configuration\"\u003eThird Party API Gateway Configuration\u003c/a\u003e\u003c/li\u003e\n\u003cli\u003e\u003ca href=\"#Local-Model-Configuration\"\u003eLocal Model Configuration\u003c/a\u003e\u003c/li\u003e\n\u003cli\u003e\u003ca href=\"#Obsidian\"\u003eObsidian\u003c/a\u003e\u003c/li\u003e\n\u003c/ol\u003e",
+              "articleHtml": "\u003ch1 id=\"Agent-Harness--Runtime-Installation\"\u003eAgent Harness \u0026amp; Runtime Installation\u003ca aria-hidden=\"true\" tabindex=\"-1\" href=\"#Agent-Harness--Runtime-Installation\"\u003e\u003ci class=\"fa-solid fa-link\"\u003e\u003c/i\u003e\u003c/a\u003e\u003c/h1\u003e\n\u003cp\u003eFirst we need an agent harness + runtime. I recommend to use Pi coding agent which is easy, fast to use and you can have more control with their agent hardness and extended capabilities. We can use Pi agent with 3rd party API gateway and locally deployed model. Run following command to install\u003c/p\u003e\n\u003cpre\u003e\u003ccode class=\"hljs language-bash\"\u003ebrew install fd ripgrep\nbrew install pi-coding-agent\n\u003c/code\u003e\u003c/pre\u003e\n\u003ch1 id=\"Third-Party-API-Gateway-Configuration\"\u003eThird Party API Gateway Configuration\u003ca aria-hidden=\"true\" tabindex=\"-1\" href=\"#Third-Party-API-Gateway-Configuration\"\u003e\u003ci class=\"fa-solid fa-link\"\u003e\u003c/i\u003e\u003c/a\u003e\u003c/h1\u003e\n\u003cp\u003eTo keep API key secret, we should use MacOS Keychain. Let store the API key in the Keychain first\u003c/p\u003e\n\u003cpre\u003e\u003ccode class=\"hljs language-bash\"\u003esecurity add-generic-password -a \u003cspan class=\"hljs-string\"\u003e\u0026quot;\u003cspan class=\"hljs-variable\"\u003e$USER\u003c/span\u003e\u0026quot;\u003c/span\u003e -s opencode -w \u003cspan class=\"hljs-string\"\u003e\u0026#x27;oc_sk_...\u0026#x27;\u003c/span\u003e\n\u003c/code\u003e\u003c/pre\u003e\n\u003cp\u003eTo use third party provided API Gateway e.g. OpenCode Go subscription, we can configure via modifying file \u003ccode\u003e~/.pi/agent/settings.json\u003c/code\u003e with following content:\u003c/p\u003e\n\u003cpre\u003e\u003ccode\u003e{\n    \u0026quot;defaultProvider\u0026quot;: \u0026quot;opencode-go\u0026quot;,\n    \u0026quot;defaultModel\u0026quot;: \u0026quot;deepseek-v4.1-flash\u0026quot;,\n    \u0026quot;defaultThinkingLevel\u0026quot;: \u0026quot;max\u0026quot;\n}\n\u003c/code\u003e\u003c/pre\u003e\n\u003cp\u003eIn order to enable access we need to configure the API key via adding following file to \u003ccode\u003e~/.zshenv\u003c/code\u003e\u003c/p\u003e\n\u003cpre\u003e\u003ccode class=\"hljs language-bash\"\u003e\u003cspan class=\"hljs-built_in\"\u003eexport\u003c/span\u003e OPENCODE_API_KEY=\u003cspan class=\"hljs-string\"\u003e\u0026quot;\u003cspan class=\"hljs-subst\"\u003e$(security find-generic-password -a \u003cspan class=\"hljs-string\"\u003e\u0026quot;\u003cspan class=\"hljs-variable\"\u003e$USER\u003c/span\u003e\u0026quot;\u003c/span\u003e -s opencode -w)\u003c/span\u003e\u0026quot;\u003c/span\u003e\n\u003c/code\u003e\u003c/pre\u003e\n\u003cp\u003eSome other option to consider is for example Google AI Studio with its generous free tier plan via \u003ca href=\"https://aistudio.google.com/api-keys\" rel=\"nofollow\" target=\"_blank\"\u003eAPI key\u003c/a\u003e. As of December 2026, following free-tier model are available with some rate limit but is comparable to DeepSeek V4.1 Flash:\u003c/p\u003e\n\u003ctable\u003e\u003cthead\u003e\u003ctr\u003e\u003cth\u003eModel\u003c/th\u003e\u003cth\u003eContext window\u003c/th\u003e\u003cth\u003eFree tier limit\u003c/th\u003e\u003cth\u003eThinking effort\u003c/th\u003e\u003cth\u003eAA Intelligence Index\u003c/th\u003e\u003c/tr\u003e\u003c/thead\u003e\u003ctbody\u003e\u003ctr\u003e\u003ctd\u003eDeepSeek V4.1 Flash\u003c/td\u003e\u003ctd\u003e1M\u003c/td\u003e\u003ctd\u003eN/A\u003c/td\u003e\u003ctd\u003emax\u003c/td\u003e\u003ctd\u003e40\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003eGemini Helium\u003c/td\u003e\u003ctd\u003e1M\u003c/td\u003e\u003ctd\u003e5 RPM, 250K TPM, 20 RPD\u003c/td\u003e\u003ctd\u003e\u003ccode\u003exhigh\u003c/code\u003e\u003c/td\u003e\u003ctd\u003e55\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003eGemini 4 Hydrogen\u003c/td\u003e\u003ctd\u003e1M\u003c/td\u003e\u003ctd\u003e5 RPM, 250K TPM, 20 RPD\u003c/td\u003e\u003ctd\u003e\u003ccode\u003exhigh\u003c/code\u003e\u003c/td\u003e\u003ctd\u003e51\u003c/td\u003e\u003c/tr\u003e\u003c/tbody\u003e\u003c/table\u003e\n\u003cp\u003eTo use a Google AI Studio key with Pi, store it in the Keychain under a \u003ccode\u003egemini\u003c/code\u003e service and export \u003ccode\u003eGEMINI_API_KEY\u003c/code\u003e in \u003ccode\u003e~/.zshenv\u003c/code\u003e (Pi\u0026#x27;s provider name for Google AI Studio is \u003ccode\u003egoogle\u003c/code\u003e):\u003c/p\u003e\n\u003cpre\u003e\u003ccode class=\"hljs language-bash\"\u003esecurity add-generic-password -a \u003cspan class=\"hljs-string\"\u003e\u0026quot;\u003cspan class=\"hljs-variable\"\u003e$USER\u003c/span\u003e\u0026quot;\u003c/span\u003e -s gemini -w \u003cspan class=\"hljs-string\"\u003e\u0026#x27;AIza...\u0026#x27;\u003c/span\u003e\n\u003c/code\u003e\u003c/pre\u003e\n\u003cpre\u003e\u003ccode class=\"hljs language-bash\"\u003e\u003cspan class=\"hljs-built_in\"\u003eexport\u003c/span\u003e GEMINI_API_KEY=\u003cspan class=\"hljs-string\"\u003e\u0026quot;\u003cspan class=\"hljs-subst\"\u003e$(security find-generic-password -a \u003cspan class=\"hljs-string\"\u003e\u0026quot;\u003cspan class=\"hljs-variable\"\u003e$USER\u003c/span\u003e\u0026quot;\u003c/span\u003e -s gemini -w)\u003c/span\u003e\u0026quot;\u003c/span\u003e\n\u003c/code\u003e\u003c/pre\u003e\n\u003cp\u003eTo make it the default, update \u003ccode\u003e~/.pi/agent/settings.json\u003c/code\u003e:\u003c/p\u003e\n\u003cpre\u003e\u003ccode\u003e{\n    \u0026quot;defaultProvider\u0026quot;: \u0026quot;google\u0026quot;,\n    \u0026quot;defaultModel\u0026quot;: \u0026quot;gemini-helium\u0026quot;,\n    \u0026quot;defaultThinkingLevel\u0026quot;: \u0026quot;xhigh\u0026quot;\n}\n\u003c/code\u003e\u003c/pre\u003e\n\u003ch1 id=\"Local-Model-Configuration\"\u003eLocal Model Configuration\u003ca aria-hidden=\"true\" tabindex=\"-1\" href=\"#Local-Model-Configuration\"\u003e\u003ci class=\"fa-solid fa-link\"\u003e\u003c/i\u003e\u003c/a\u003e\u003c/h1\u003e\n\u003cp\u003eWe can run a local LLM using Ollama. Run following command to install\u003c/p\u003e\n\u003cpre\u003e\u003ccode class=\"hljs language-bash\"\u003ebrew install ollama\n\u003c/code\u003e\u003c/pre\u003e\n\u003cp\u003eTo save the model to external storage, we can set environment variable \u003ccode\u003eOLLAMA_MODELS\u003c/code\u003e:\u003c/p\u003e\n\u003cpre\u003e\u003ccode class=\"hljs language-bash\"\u003e/usr/libexec/PlistBuddy -c \u003cspan class=\"hljs-string\"\u003e\u0026quot;Add :EnvironmentVariables:OLLAMA_MODELS string /\u0026lt;path to your external disk\u0026gt;/Ollama\u0026quot;\u003c/span\u003e ~/Library/LaunchAgents/homebrew.mxcl.ollama.plist\nlaunchctl unload ~/Library/LaunchAgents/homebrew.mxcl.ollama.plist\nlaunchctl load ~/Library/LaunchAgents/homebrew.mxcl.ollama.plist\n\u003c/code\u003e\u003c/pre\u003e\n\u003cp\u003eStart ollama in the background and restart at login\u003c/p\u003e\n\u003cpre\u003e\u003ccode class=\"hljs language-bash\"\u003ebrew services start ollama\n\u003c/code\u003e\u003c/pre\u003e\n\u003cp\u003eNow we need to choose a LLM model for running locally. I recommend to use \u003ca href=\"https://huggingface.co/Qwen/Qwen3.5-9B\" rel=\"nofollow\" target=\"_blank\"\u003e\u003ccode\u003eQwen/Qwen3.5-9B\u003c/code\u003e\u003c/a\u003e for Mac Mini with 16GB RAM or \u003ca href=\"https://huggingface.co/unsloth/Qwen3.5-35B-A3B-GGUF\" rel=\"nofollow\" target=\"_blank\"\u003e\u003ccode\u003eunsloth/Qwen3.5-35B-A3B-GGUF\u003c/code\u003e\u003c/a\u003e for 24G RAM. This model is supported by ollama (see \u003ca href=\"https://ollama.com/library/qwen3.5\" rel=\"nofollow\" target=\"_blank\"\u003emodel page\u003c/a\u003e). Use following command to download the model:\u003c/p\u003e\n\u003cpre\u003e\u003ccode class=\"hljs language-bash\"\u003eollama pull qwen3.5:9b\n\u003c/code\u003e\u003c/pre\u003e\n\u003cp\u003eRun it locally and verify the functionality.\u003c/p\u003e\n\u003cpre\u003e\u003ccode class=\"hljs language-bash\"\u003eollama run qwen3.5 --think=\u003cspan class=\"hljs-literal\"\u003efalse\u003c/span\u003e\n\u003c/code\u003e\u003c/pre\u003e\n\u003cp\u003eThe default parameter of qwen3.5 by ollama has problem we need to fix it\u003c/p\u003e\n\u003cp\u003eSave following content as \u003ccode\u003e./qwen3.5-fix-tool-usage.Modelfile\u003c/code\u003e\u003c/p\u003e\n\u003cpre\u003e\u003ccode\u003eFROM qwen3.5:9b\n# JSON format has many repetitive character, setting to 0\nPARAMETER presence_penalty 0\nPARAMETER frequency_penalty 0\n# we need deterministic answer for agentic usage\nPARAMETER temperature 0.5\n# sets the context window size to 4096\nPARAMETER num_ctx 65536\n\u003c/code\u003e\u003c/pre\u003e\n\u003cpre\u003e\u003ccode class=\"hljs language-bash\"\u003eollama create qwen3.5-fix-tool-usage -f ./qwen3.5-fix-tool-usage.Modelfile\n\u003c/code\u003e\u003c/pre\u003e\n\u003cp\u003eTo use the local model with Pi, register Ollama as an OpenAI-compatible provider in \u003ccode\u003e~/.pi/agent/models.json\u003c/code\u003e:\u003c/p\u003e\n\u003cpre\u003e\u003ccode class=\"hljs language-json\"\u003e\u003cspan class=\"hljs-punctuation\"\u003e{\u003c/span\u003e\n    \u003cspan class=\"hljs-attr\"\u003e\u0026quot;$schema\u0026quot;\u003c/span\u003e\u003cspan class=\"hljs-punctuation\"\u003e:\u003c/span\u003e \u003cspan class=\"hljs-string\"\u003e\u0026quot;https://pi.dev/schemas/models.schema.json\u0026quot;\u003c/span\u003e\u003cspan class=\"hljs-punctuation\"\u003e,\u003c/span\u003e\n    \u003cspan class=\"hljs-attr\"\u003e\u0026quot;providers\u0026quot;\u003c/span\u003e\u003cspan class=\"hljs-punctuation\"\u003e:\u003c/span\u003e \u003cspan class=\"hljs-punctuation\"\u003e{\u003c/span\u003e\n        \u003cspan class=\"hljs-attr\"\u003e\u0026quot;ollama\u0026quot;\u003c/span\u003e\u003cspan class=\"hljs-punctuation\"\u003e:\u003c/span\u003e \u003cspan class=\"hljs-punctuation\"\u003e{\u003c/span\u003e\n            \u003cspan class=\"hljs-attr\"\u003e\u0026quot;baseUrl\u0026quot;\u003c/span\u003e\u003cspan class=\"hljs-punctuation\"\u003e:\u003c/span\u003e \u003cspan class=\"hljs-string\"\u003e\u0026quot;http://localhost:11434/v1\u0026quot;\u003c/span\u003e\u003cspan class=\"hljs-punctuation\"\u003e,\u003c/span\u003e\n            \u003cspan class=\"hljs-attr\"\u003e\u0026quot;api\u0026quot;\u003c/span\u003e\u003cspan class=\"hljs-punctuation\"\u003e:\u003c/span\u003e \u003cspan class=\"hljs-string\"\u003e\u0026quot;openai-completions\u0026quot;\u003c/span\u003e\u003cspan class=\"hljs-punctuation\"\u003e,\u003c/span\u003e\n            \u003cspan class=\"hljs-attr\"\u003e\u0026quot;apiKey\u0026quot;\u003c/span\u003e\u003cspan class=\"hljs-punctuation\"\u003e:\u003c/span\u003e \u003cspan class=\"hljs-string\"\u003e\u0026quot;ollama\u0026quot;\u003c/span\u003e\u003cspan class=\"hljs-punctuation\"\u003e,\u003c/span\u003e\n            \u003cspan class=\"hljs-attr\"\u003e\u0026quot;models\u0026quot;\u003c/span\u003e\u003cspan class=\"hljs-punctuation\"\u003e:\u003c/span\u003e \u003cspan class=\"hljs-punctuation\"\u003e[\u003c/span\u003e\n                \u003cspan class=\"hljs-punctuation\"\u003e{\u003c/span\u003e \u003cspan class=\"hljs-attr\"\u003e\u0026quot;id\u0026quot;\u003c/span\u003e\u003cspan class=\"hljs-punctuation\"\u003e:\u003c/span\u003e \u003cspan class=\"hljs-string\"\u003e\u0026quot;qwen3.5-fix-tool-usage\u0026quot;\u003c/span\u003e\u003cspan class=\"hljs-punctuation\"\u003e,\u003c/span\u003e \u003cspan class=\"hljs-attr\"\u003e\u0026quot;contextWindow\u0026quot;\u003c/span\u003e\u003cspan class=\"hljs-punctuation\"\u003e:\u003c/span\u003e \u003cspan class=\"hljs-number\"\u003e65536\u003c/span\u003e \u003cspan class=\"hljs-punctuation\"\u003e}\u003c/span\u003e\n            \u003cspan class=\"hljs-punctuation\"\u003e]\u003c/span\u003e\n        \u003cspan class=\"hljs-punctuation\"\u003e}\u003c/span\u003e\n    \u003cspan class=\"hljs-punctuation\"\u003e}\u003c/span\u003e\n\u003cspan class=\"hljs-punctuation\"\u003e}\u003c/span\u003e\n\u003c/code\u003e\u003c/pre\u003e\n\u003cp\u003ePi picks up the new provider when opening \u003ccode\u003e/model\u003c/code\u003e, then the model can be selected there. To make it the default, update \u003ccode\u003e~/.pi/agent/settings.json\u003c/code\u003e:\u003c/p\u003e\n\u003cpre\u003e\u003ccode class=\"hljs language-json\"\u003e\u003cspan class=\"hljs-punctuation\"\u003e{\u003c/span\u003e\n    \u003cspan class=\"hljs-attr\"\u003e\u0026quot;defaultProvider\u0026quot;\u003c/span\u003e\u003cspan class=\"hljs-punctuation\"\u003e:\u003c/span\u003e \u003cspan class=\"hljs-string\"\u003e\u0026quot;ollama\u0026quot;\u003c/span\u003e\u003cspan class=\"hljs-punctuation\"\u003e,\u003c/span\u003e\n    \u003cspan class=\"hljs-attr\"\u003e\u0026quot;defaultModel\u0026quot;\u003c/span\u003e\u003cspan class=\"hljs-punctuation\"\u003e:\u003c/span\u003e \u003cspan class=\"hljs-string\"\u003e\u0026quot;qwen3.5-fix-tool-usage\u0026quot;\u003c/span\u003e\u003cspan class=\"hljs-punctuation\"\u003e,\u003c/span\u003e\n    \u003cspan class=\"hljs-attr\"\u003e\u0026quot;defaultThinkingLevel\u0026quot;\u003c/span\u003e\u003cspan class=\"hljs-punctuation\"\u003e:\u003c/span\u003e \u003cspan class=\"hljs-string\"\u003e\u0026quot;off\u0026quot;\u003c/span\u003e\n\u003cspan class=\"hljs-punctuation\"\u003e}\u003c/span\u003e\n\u003c/code\u003e\u003c/pre\u003e\n\u003ch1 id=\"Obsidian\"\u003eObsidian\u003ca aria-hidden=\"true\" tabindex=\"-1\" href=\"#Obsidian\"\u003e\u003ci class=\"fa-solid fa-link\"\u003e\u003c/i\u003e\u003c/a\u003e\u003c/h1\u003e\n\u003cpre\u003e\u003ccode class=\"hljs language-bash\"\u003ebrew install --cask obsidian\n\u003c/code\u003e\u003c/pre\u003e\n\u003cp\u003eI have asked agent to store all the agents rules \u0026amp; shared memory into \u003ccode\u003eObsidian\u003c/code\u003e.\u003c/p\u003e"
+            },
+            "lang": "en",
+            "_nextI18Next": {
+              "initialI18nStore": {
+                "en": {
+                  "navbar": {
+                    "Home": "Home",
+                    "Language": "Language",
+                    "Tags": "Tags",
+                    "en": "English",
+                    "es": "Spanish",
+                    "zh": "Chinese"
+                  },
+                  "post-layout": {
+                    "Author": "Author: {{author}}",
+                    "Tags": "Tags",
+                    "Keywords": "Keywords"
+                  }
+                }
+              },
+              "initialLocale": "en",
+              "ns": ["navbar", "post-layout"],
+              "userConfig": {
+                "i18n": {
+                  "defaultLocale": "en",
+                  "locales": ["en", "es", "zh"]
+                },
+                "default": {
+                  "i18n": {
+                    "defaultLocale": "en",
+                    "locales": ["en", "es", "zh"]
+                  }
+                }
+              }
+            }
+          },
+          "__N_SSG": true
+        },
+        "page": "/posts/[slug]",
+        "query": { "slug": "ai-setup" },
+        "buildId": "fixed",
+        "runtimeConfig": {
+          "siteConfig": {
+            "siteAuthor": "Gao",
+            "siteTitle": "Gao's blog",
+            "siteDescription": "Gao's blog",
+            "aboutMe": "see more about me on my Github profile.",
+            "email": "dalao1002@gmail.com",
+            "linkedin": "shuxig",
+            "github": "vitaminac",
+            "gitlab": "vitaminac",
+            "redbook": "622dca68000000001000c9b2",
+            "kaggle": "dalao1002",
+            "leetcode": "dalao1002",
+            "disqusUsername": "blog-vnwybnwkiz",
+            "i18n": { "defaultLocale": "en", "locales": ["en", "es", "zh"] }
+          }
+        },
+        "isFallback": false,
+        "gsp": true,
+        "scriptLoader": []
+      }
+    </script>
+  </body>
+</html>
